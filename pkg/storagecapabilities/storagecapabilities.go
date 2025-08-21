@@ -184,6 +184,7 @@ var CloneStrategyByProvisionerKey = map[string]cdiv1.CDICloneStrategy{
 	"csi.san.synology.com/iscsi":               cdiv1.CloneStrategyCsiClone,
 	"csi.san.synology.com/nfs":                 cdiv1.CloneStrategyCsiClone,
 	"csi.san.synology.com/smb":                 cdiv1.CloneStrategyCsiClone,
+	"blockvolume.csi.oraclecloud.com":          cdiv1.CloneStrategyCsiClone,
 }
 
 // MinimumSupportedPVCSizeByProvisionerKey defines the minimum supported PVC size for a provisioner
@@ -199,6 +200,7 @@ var MinimumSupportedPVCSizeByProvisionerKey = map[string]string{
 	"csi.san.synology.com/smb":   "1Gi",
 	// https://cloud.google.com/netapp/volumes/docs/discover/service-levels
 	"csi.trident.netapp.io/gcnv-flex": "1Gi",
+	"blockvolume.csi.oraclecloud.com": "50Gi",
 }
 
 const (
